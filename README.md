@@ -1,70 +1,47 @@
-## Hi there! 👋
+## Hi 👋
 
-I'm **Bradley Paterson GANGNOU KANA**, a passionate developer based in **Paris, France**. I love creating innovative solutions and exploring new technologies. Let's connect and build something amazing together!
+I'm **Bradley KANA** — software engineer, apprenticeship-trained SRE-in-progress, based in Paris.
 
-## About Me
-
-I'm a developer with a knack for solving complex problems through code. Currently, I work on diverse projects that challenge my skills and creativity.
-
-## Skills & Technologies
-
-[![My Skills](https://skillicons.dev/icons?i=php,vue,typescript,javascript,python,react,laravel,java,docker,aws,jest,c,nodejs,sql,&perline=20)](https://skillicons.dev)
-
-## Top Projects
-### DocuWriter
-
-[**Dépôt GitHub**](https://github.com/BradleyG2004/DocuWriter) | Completion de document par l'IA.
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-
----
-[**Dépôt GitHub**](https://github.com/BradleyG2004/bigdata) | ETL : Mongo + Kafka + Spark + Grafana
-
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+Currently shipping internal tooling at **Malakoff Humanis** (DSI, Environment Governance team) while finishing my M2 in Software Architecture & AI (CESI + UQO dual degree, graduating summer 2027). Daily driver: Cursor + Claude Code, with firm rules on what gets pasted into them when the codebase is sensitive.
 
 ---
 
-### LoadBalancer
+## 🧰 What I actually use
 
-[**Dépôt GitHub**](https://github.com/BradleyG2004/load-balancer) | Équilibreur de charge simple.
-
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-
----
-
-### FConverter
-
-[**Dépôt GitHub**](https://github.com/BradleyG2004/FConverter) | Convertisseur de fichiers (CSV , JSON , XML).
-
-[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
+- **Linux & systems** — RHEL (3 yrs daily, 1 yr owning a DNE Docker multi-container stack), Docker, bash scripting
+- **Backend** — TypeScript / Node, Python (FastAPI, automation pipelines), PHP, Java
+- **Frontend** — React, Vite, Tailwind, FullCalendar
+- **Cloud** — AWS (EC2/RDS/S3, GenAI + Cloud 101 certified), GCP (GenAI + LLM certified), Docker, Terraform (notions)
+- **AI-assisted dev** — Cursor, Claude Code, OpenAI / Mistral / Gemini APIs, RAG (BM25 + vector), scrubber patterns for sensitive codebases
 
 ---
 
-### MigrationCycle
+## 📦 Projects I actually maintain
 
-[**Dépôt GitHub**](https://github.com/BradleyG2004/MigrationCycle2) | Pipe for PHP migration(PHP5 to PHP8).
+### 🗓️ [Jasper](https://github.com/BradleyG2004/Jasper) — env-occupation tracker shipped to a real team
 
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+Internal full-stack tool replacing a shared Excel that kept producing silent double-bookings for an IT governance team. Node/TS + React + MySQL on Render + TiDB. Reservation workflow (demandeur → validateur), multi-scale calendar, agentic NL assistant with read-only + action-drafting pattern (safe tool-use), CSV & Excel import/export with arbitrage **before** write, 194/194 integration tests, 14 releases. **The piece I'm proudest of — maintained in production, iterated with real users.**
+
+### 🔄 [MigrationCycle2](https://github.com/BradleyG2004/MigrationCycle2) — dual-track legacy migration (PHP + DB)
+
+Automated PHP 5.3 → 8.2 **and** MySQL 5.5 → PostgreSQL 15 of a national salary simulator for the French Ministry of National Education. Docker Compose profiles (`run` for exploitation, `migrate` for the full pipeline), zero-downtime side-by-side validation, chain of CodeSniffer → Rector → pgloader. Documented in a "Risks" matrix because automated migration ≠ validated migration.
+
+### 🤖 [DocuWriter](https://github.com/BradleyG2004/docuwriter) — LLM template filler, built in a 12h solo sprint
+
+Python + FastAPI + React. Versioned public API, SSE streaming, BM25 retriever, provider abstraction (local Ollama / OpenAI / Gemini), SQLite persistence, RAG confidence badges per completion.
+
+### 🛡️ [php-securite-lab](https://github.com/BradleyG2004/php-securite-lab) — 27 intentional web vulnerabilities
+
+Pedagogical lab shipping real SQLi, XSS, CSRF, RCE, session-fixation cases — built to practice what attackers exploit at the web layer, by writing the attacker side first.
+
+### 🧪 [KATIKA](https://github.com/BradleyG2004/KATIKA) — co-subscription app
+
+Solo product ownership. Vue.js front, split-payment flow.
 
 ---
 
-### TaskerServer
+## 📬 Reach me
 
-[**Dépôt GitHub**](https://github.com/BradleyG2004/TaskerServer) | Serveur pour une app de Rendez-vous.
+[LinkedIn](https://www.linkedin.com/in/bradleykana/) · [Email](mailto:bgangnoukana@gmail.com)
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-
----
-
-### KATIKA
-
-[**Dépôt GitHub**](https://github.com/BradleyG2004/KATIKA) | App de co-abonnement.
-
-[![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)](https://vuejs.org/)
-
-
-## Connect with Me
-
-<a href="https://www.linkedin.com/in/bradleykana/" target="_blank" rel="noopener noreferrer"><Icon /> Linkedin</a>
+Open to conversations on SRE, DevOps, platform engineering, product engineering with coding agents, or anything about making legacy systems work better in production.
